@@ -1,20 +1,20 @@
 {
-  "name": "warlock",
-  "package": "warlock",
-  "version": "1.0.0",
-  "title": "مكتبة warlock — مكتبة warlock للغة APL للغة APL",
-  "description": "مكتبة warlock للغة APL. كلمات عربية للغة APL تلف حزمة warlock.",
-  "entry": "warlock_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "warlock"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "warlock"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-warlock"
+ "name": "warlock",
+ "package": "warlock",
+ "version": "1.0.0",
+ "title": "مكتبة warlock للغة APL",
+ "description": "مكتبة warlock للغة APL. كلمات عربية للغة APL تلف حزمة warlock.",
+ "entry": "warlock_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "warlock"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "warlock"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-warlock"
 }
